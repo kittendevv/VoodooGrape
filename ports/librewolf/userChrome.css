@@ -1,0 +1,141 @@
+* { 
+  border-radius: 0 !important; 
+  outline-style: none !important;
+}
+
+.browser-titlebar { display: none !important; }
+#sidebar-container { display: none !important; }
+#sidebar-panel-header { display: none !important; }
+#sidebar-box { padding-inline-start: 0px !important; }
+#sidebar-splitter { display: none !important; }
+
+:root {
+  --voodoo-base00: #221624;
+  --voodoo-base01: #221624;
+  --voodoo-base02: #442B48;
+  --voodoo-base03: #DB6CFF;
+  --voodoo-base04: #FFE4AB;
+  --voodoo-base05: #FFECC4;
+  --voodoo-base06: #FFFAEE;
+  --voodoo-base07: #FFFCF7;
+  --voodoo-base08: #C5283D;
+  --voodoo-base09: #E9724C;
+  --voodoo-base0A: #FFC857;
+  --voodoo-base0B: #4EEC5C;
+  --voodoo-base0C: #17BEBB;
+  --voodoo-base0D: #7CAFC2;
+  --voodoo-base0E: #BA8BAF;
+  --voodoo-base0F: #823012;
+
+  --lwt-accent-color: var(--voodoo-base00) !important;
+  --lwt-text-color: var(--voodoo-base05) !important;
+  
+  --toolbar-bgcolor: var(--voodoo-base00) !important;
+  --toolbar-color: var(--voodoo-base05) !important;
+  --toolbar-field-background-color: var(--voodoo-base01) !important;
+  --toolbar-field-color: var(--voodoo-base05) !important;
+  --toolbar-field-border-color: var(--voodoo-base02) !important;
+  --toolbar-field-focus-background-color: var(--voodoo-base01) !important;
+  --toolbar-field-focus-border-color: var(--voodoo-base0D) !important;
+  --toolbar-field-focus-color: var(--voodoo-base06) !important;
+
+  --tab-selected-bgcolor: var(--voodoo-base02) !important;
+  --tab-selected-color: var(--voodoo-base06) !important;
+  --tab-loading-fill: var(--voodoo-base0D) !important;
+  
+  --arrowpanel-background: var(--voodoo-base01) !important;
+  --arrowpanel-color: var(--voodoo-base05) !important;
+  --arrowpanel-border-color: var(--voodoo-base02) !important;
+
+  --autocomplete-popup-background: var(--voodoo-base01) !important;
+  --autocomplete-popup-color: var(--voodoo-base05) !important;
+  --autocomplete-popup-highlight-background: var(--voodoo-base02) !important;
+}
+
+#navigator-toolbox {
+  background-color: var(--voodoo-base00) !important;
+  border-bottom: 1px solid var(--voodoo-base02) !important;
+}
+
+#urlbar {
+  --toolbar-field-focus-background-color: var(--voodoo-base01) !important;
+  --toolbar-field-focus-color: var(--voodoo-base06) !important;
+  --toolbar-field-focus-border-color: var(--voodoo-base0D) !important;
+}
+
+#urlbar-background {
+  background-color: var(--voodoo-base01) !important;
+  border: 1px solid var(--voodoo-base02) !important;
+}
+
+#urlbar[focused="true"] > #urlbar-background,
+#urlbar[breakout-extend] > #urlbar-background,
+#urlbar[focused="true"] > .urlbar-background,
+#urlbar:focus-within > .urlbar-background {
+  background-color: var(--voodoo-base01) !important;
+  border-color: var(--voodoo-base0D) !important;
+  box-shadow: none !important;
+}
+
+#urlbar[focused="true"] .urlbar-input-container,
+#urlbar:focus-within .urlbar-input-container {
+  background-color: var(--voodoo-base01) !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+#urlbar[focused="true"] #urlbar-input,
+#urlbar[breakout-extend] #urlbar-input {
+  color: var(--voodoo-base06) !important;
+  caret-color: var(--voodoo-base06) !important;
+}
+
+menupopup, panel {
+  --panel-background: var(--voodoo-base01) !important;
+  --panel-color: var(--voodoo-base05) !important;
+  --panel-border-color: var(--voodoo-base02) !important;
+}
+
+menuitem:hover, menu:hover {
+  background-color: var(--voodoo-base02) !important;
+  color: var(--voodoo-base06) !important;
+}
+
+.browser-toolbar {
+  background-color: var(--voodoo-base01) !important;
+  color: var(--voodoo-base05) !important;
+}
+
+.urlbarView-background,
+.urlbarView,
+.urlbarView-body-inner,
+.urlbarView-results,
+#urlbar-results {
+  background-color: var(--voodoo-base01) !important;
+  color: var(--voodoo-base05) !important;
+}
+
+panelview,
+.panel-viewcontainer,
+.panel-subView,
+#appMenu-popup {
+  background-color: var(--voodoo-base01) !important;
+  color: var(--voodoo-base05) !important;
+}
+
+#appMenu-popup toolbarbutton,
+#appMenu-popup menu,
+#appMenu-popup menuitem {
+  color: var(--voodoo-base05) !important;
+}
+
+#appMenu-popup toolbarbutton:hover,
+#appMenu-popup menu:hover,
+#appMenu-popup menuitem:hover {
+  background-color: var(--voodoo-base02) !important;
+  color: var(--voodoo-base06) !important;
+}
+
+#appMenu-popup panelmultiview {
+  background-color: var(--voodoo-base01) !important;
+}

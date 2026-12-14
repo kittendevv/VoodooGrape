@@ -1,0 +1,29 @@
+@-moz-document url-prefix("about:") {
+	* { border-radius: 0px !important; }
+	.wide-container {
+		background-color: #221624 !important;
+	}
+	.column { background-color: #DB6CFF !important; }
+	#preferences-stack {
+		background-color: #221624 !important;
+	}
+	.moz-card {
+		border-style: none;
+		background-color: #221624;
+	}
+	button[selected] {
+		background-color: #442B48 !important;
+		color: var(--text-color) !important;
+	}
+	button[selected]::before {
+		background-color: #DB6CFF !important;
+		border-radius: 0px !important;
+	}
+	#search-container {
+		background-color: #221624 !important;
+	}
+}
+
+.nova-outer-wrapper {
+	background-color: #221624 !important;
+}
